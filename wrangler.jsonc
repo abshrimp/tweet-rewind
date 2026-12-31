@@ -2,6 +2,10 @@
   "name": "tweet-rewind",
   "main": "worker.mjs",
   "compatibility_date": "2026-06-01",
+  "vars": {
+    "REWIND_CLOSED": "true",
+    "TWITTRAPI_RPS": "30"
+  },
   "build": { "command": "node scripts/build-pages.mjs" },
   "assets": {
     "directory": "./public",

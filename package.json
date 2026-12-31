@@ -1,0 +1,8 @@
+{
+  "name": "tweet-rewind",
+  "private": true,
+  "dependencies": {
+    "@fontsource-variable/anybody": "6.0.2",
+    "kuromoji": "0.1.2"
+  }
+}

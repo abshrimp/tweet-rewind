@@ -1,0 +1,24 @@
+{
+  "name": "tweet-rewind",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-06-01",
+  "build": { "command": "node scripts/build-pages.mjs" },
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api", "/api/*", "/config.js"],
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "durable_objects": {"bindings":[{"name":"TRIAL_QUOTA","class_name":"TrialQuota"}]},
+  "migrations": [{"tag":"v1","new_sqlite_classes":["TrialQuota"]}],
+  "previews": {
+    "durable_objects": {"bindings":[{"name":"TRIAL_QUOTA","class_name":"TrialQuota"}]},
+    "ratelimits": [
+      { "name": "REWIND_LIMIT", "namespace_id": "1002", "simple": { "limit": 120, "period": 60 } }
+    ]
+  },
+  "ratelimits": [
+    { "name": "REWIND_LIMIT", "namespace_id": "1001", "simple": { "limit": 120, "period": 60 } }
+  ]
+}

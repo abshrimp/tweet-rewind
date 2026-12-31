@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env*
+.DS_Store
+*.log
+/public/kuromoji-0.1.2/
+
+/public/fonts/stats.woff2
+/public/fonts/stats-LICENSE.txt

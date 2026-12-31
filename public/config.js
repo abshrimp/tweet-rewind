@@ -1,0 +1,1 @@
+window.REWIND_YEAR=2026
